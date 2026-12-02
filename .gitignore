@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Original and processed datasets
+*.csv
+
+# Generated embeddings and article indices
+*.npy
+*.npz
+
+# Saved machine learning models
+*.pkl
+*.joblib
+
+# Dataset archives
+*.zip

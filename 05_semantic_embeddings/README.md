@@ -33,3 +33,25 @@ Both experiments use `news_dataset_redesigned_NoMerge.csv`, with selective downs
 Precomputed embeddings and article indices are not distributed with this repository. They must be regenerated using the corresponding dataset and embedding generation procedure.
 
 The semantic embedding experiments were exploratory alternatives to the traditional feature-based classification models.
+
+## Usage
+
+From the repository root, generate the required embeddings:
+
+```bash
+python 05_semantic_embeddings/generate_embeddings.py
+```
+
+Run the direct embedding experiment:
+
+```bash
+python 05_semantic_embeddings/nc_sentence_embeddings.py
+```
+
+Run the chunk-based embedding experiment:
+
+```bash
+python 05_semantic_embeddings/nc_sentence_embeddings_v2.py
+```
+
+Embedding generation is computationally intensive and may take considerable time on CPU-only systems.
